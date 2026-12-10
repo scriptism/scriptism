@@ -1,6 +1,6 @@
 <h1 align="center"> 🙋‍♀️ I'm Amin Puya.
   <br/>
-  I ❤️  Coding and Data Science  <br/>
+  I l❤️ve  Coding and Data Science  <br/>
 and I live in Germany 🇩🇪 </h1>
 <div align="center">
   | :--: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--: | :--: |
